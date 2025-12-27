@@ -52,3 +52,24 @@ Generative AI Model
 MongoDB (Chat History / User Data)
 
 
+## ▶️ How to Run the Project Locally
+
+Follow the steps below to run the project on your local machine.
+
+### 1️⃣ Clone the Repository
+
+git clone https://github.com/beingprateek/AI-CHATBOT-Hackathon-Project.git
+cd AI-CHATBOT-Hackathon-Project
+
+cd frontend
+npm install
+npm run dev
+
+cd backend
+npm install
+npm run dev
+
+
+
+
+
